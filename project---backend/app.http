@@ -1,0 +1,41 @@
+### Register a new user
+POST http://localhost:5000/api/register
+Content-Type: application/json
+
+{
+  "email": "user1@example.com",
+  "password": "123456"
+}
+
+### Register another user
+POST http://localhost:5000/api/register
+Content-Type: application/json
+
+{
+  "email": "user2@example.com",
+  "password": "abcdef"
+}
+
+### Login as first user
+POST http://localhost:5000/api/login
+Content-Type: application/json
+
+{
+  "email": "test1@example.com",
+  "password": "123456"
+}
+
+### Login as second user
+POST http://localhost:5000/api/login
+Content-Type: application/json
+
+{
+  "email": "test2@example.com",
+  "password": "abcdef"
+}
+
+### Check current session
+GET http://localhost:5000/api/me
+
+### Logout current session
+POST http://localhost:5000/api/logout
